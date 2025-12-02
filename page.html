@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pages</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="fontawesome-free-5.15.1-web/css/all.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+
+    <header x-data="{navshow:false}" @scroll.window="navshow=window.scrollY>100 ? true:false">
+        <nav class=" header-2 navbar navbar-expand-lg  navbar-light fixed-top " :class="{ 'header' :navshow}">
+            <div class="container">
+
+                <a class="navbar-brand fst-italic" href="#"> <img src="photo/2023..png" alt=""
+                        style="width: 60px ;height: 60px;" class="rounded-circle">
+                    Find Job</a>
+
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="home.html">Home</a>
+                        </li>
+
+                        <li class="nav-item ">
+                            <a class="nav-link" href="find-job.html" aria-expanded="false">
+                                find job </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="employer.html">candidate</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="candidate.html">candidate</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link " href="blog.html">blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="page.html">pages</a>
+                        </li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </nav>
+
+    </header>
+
+
+
+
+
+
+
+
+ 
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+    <!-- Vendor JS Files -->
+    <script src="codes/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="codes/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="codes/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="codes/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="codes/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="codes/vendor/php-email-form/validate.js"></script>
+
+    <!-- Template Main JS File -->
+    <script src="codes/js/main.js"></script>
+
+
+</body>
+
+</html>
